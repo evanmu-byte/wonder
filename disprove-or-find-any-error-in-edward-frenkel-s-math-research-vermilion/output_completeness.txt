@@ -1,0 +1,17 @@
+  q=2 R=[1, 1] c=['1', '5'] v=1/7 m=1: dim 2, distinct eigenvalues 2, Bethe solutions 3 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=2 R=[1, 1] c=['1', '5'] v=1/7 m=2: dim 1, distinct eigenvalues 1, Bethe solutions 6 (admissible 1), eigenvalues found among them 1 -> bijection
+  q=2 R=[1, 1, 1] c=['1', '3', '7'] v=1/5 m=1: dim 3, distinct eigenvalues 3, Bethe solutions 4 (admissible 3), eigenvalues found among them 3 -> bijection
+  q=2 R=[1, 1, 1] c=['1', '3', '7'] v=1/5 m=2: dim 3, distinct eigenvalues 3, Bethe solutions 10 (admissible 3), eigenvalues found among them 3 -> bijection
+  q=2 R=[2] c=['1'] v=1/5 m=1: dim 1, distinct eigenvalues 1, Bethe solutions 2 (admissible 1), eigenvalues found among them 1 -> bijection
+  q=2 R=[2] c=['1'] v=1/5 m=2: dim 1, distinct eigenvalues 1, Bethe solutions 3 (admissible 1), eigenvalues found among them 1 -> bijection
+  q=2 R=[2, 1] c=['1', '5'] v=1/7 m=1: dim 2, distinct eigenvalues 2, Bethe solutions 3 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=2 R=[2, 1] c=['1', '5'] v=1/7 m=2: dim 2, distinct eigenvalues 2, Bethe solutions 6 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=2 R=[2, 1] c=['1', '5'] v=1/7 m=3: dim 1, distinct eigenvalues 1, Bethe solutions 10 (admissible 1), eigenvalues found among them 1 -> bijection
+  q=3 R=[1, 2] c=['2', '1/3'] v=1/5 m=1: dim 2, distinct eigenvalues 2, Bethe solutions 3 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=3 R=[1, 2] c=['2', '1/3'] v=1/5 m=2: dim 2, distinct eigenvalues 2, Bethe solutions 6 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=2 R=[2, 2] c=['1', '7'] v=1/9 m=1: dim 2, distinct eigenvalues 2, Bethe solutions 3 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=2 R=[2, 2] c=['1', '7'] v=1/9 m=2: dim 3, distinct eigenvalues 3, Bethe solutions 6 (admissible 3), eigenvalues found among them 3 -> bijection
+  q=3/2 R=[2, 2] c=['1', '3'] v=2/7 m=1: dim 2, distinct eigenvalues 2, Bethe solutions 3 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=3/2 R=[2, 2] c=['1', '3'] v=2/7 m=2: dim 3, distinct eigenvalues 3, Bethe solutions 6 (admissible 3), eigenvalues found among them 3 -> bijection
+  q=2 R=[3, 1] c=['1', '5'] v=1/11 m=1: dim 2, distinct eigenvalues 2, Bethe solutions 3 (admissible 2), eigenvalues found among them 2 -> bijection
+  q=2 R=[3, 1] c=['1', '5'] v=1/11 m=2: dim 2, distinct eigenvalues 2, Bethe solutions 6 (admissible 2), eigenvalues found among them 2 -> bijection

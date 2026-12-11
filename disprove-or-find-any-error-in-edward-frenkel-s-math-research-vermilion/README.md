@@ -93,3 +93,12 @@ divisible by (A_{i,a} A_{i,aq_i^-2} ... A_{i,aq_i^{2-2k}})^{-1}, and Lemma 4.5 h
 Negative controls rejected everywhere: plain-q spacing (6/6 long-node cases), one factor too many
 (24/24). Nothing found.
     python3 kr_recursion.py          # ~1 min; last line True
+
+## completeness_attack.py — Conjecture 5.15 (completeness of Bethe Ansatz, sl2 eigenvalue level)
+
+All solutions of (5.24) are counted exactly: with Q monic, (5.24) for all roots is equivalent to Q
+dividing v a(z) Q(zq^-2) + q^{-2m} d(z) Q(zq^2); Groebner basis over Q; admissibility (distinct,
+non-zero roots avoiding b_j q^{+-R_j}) decided from discriminant and values. Matched against distinct
+eigenvalues of f^-1 t_V from higher_spin_attack.py. 17 sectors (spins 1/2..3/2, up to 3 magnons):
+#admissible solutions = #distinct eigenvalues = dim, every eigenvalue is a solution. No counterexample.
+    python3 completeness_attack.py   (slow: ~10 min; compare output_completeness.txt)
