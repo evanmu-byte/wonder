@@ -61,3 +61,10 @@ printed (5.23) pick y=46/17, which leaves a non-zero residue (defect 271/176) in
 the q_l equation picks y=224/71 and the residue vanishes. Fix: q^{C_li} -> q_l^{C_li} = q^{B_li}.
 
     pip install sympy && python3 bethe_nonsimplylaced.py   # last line True; output_bethe_nonsimplylaced.txt
+
+Part 4 (second, independent consistency check): the f_i of (5.19) (quantum Cartan matrix
+C_ij(q)=[C_ij]_q, C_ii(q)=[2]_{q_i}) cancel to the rational P-side of (5.23) only with the q_l shifts:
+sum_j M_ij(x) Ctilde_jk(x) = [d_i]_x delta_ik holds for M built from the derived shifts in B2, G2, B3, C3,
+F4, A3, and fails for the printed shifts in every non-simply-laced type. FR math/9810055v5 (6.6), p.31,
+visibly prints the same plain-q cross factor (with q_i in the self factor) and says it comes from the
+same M / M A^{-1}_{i,aq_i} cancellations, with substitution shifts in q_i (Sec. 6.1).

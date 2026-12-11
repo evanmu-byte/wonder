@@ -31,4 +31,11 @@ Part 3: explicit substitution
   Rescale v_2 by 5/4 (equivalently c_2^2/c_1 by 5/4, i.e. change the twist u):
      printed (5.23) then gives y = 46/17 ; residue-cancellation defect = 271/176  (non-zero: the pole of chi_q(L(Y_{2,1})) survives)
      q_l-based equation gives      y = 224/71 ; residue-cancellation defect = 0
+Part 4: the left-hand (P) side of (5.23) from f_i of (5.19)
+  B2: f-part with the derived shifts is rational with P-side of (5.23): True ; with printed shifts: False
+  G2: f-part with the derived shifts is rational with P-side of (5.23): True ; with printed shifts: False
+  B3: f-part with the derived shifts is rational with P-side of (5.23): True ; with printed shifts: False
+  C3: f-part with the derived shifts is rational with P-side of (5.23): True ; with printed shifts: False
+  F4: f-part with the derived shifts is rational with P-side of (5.23): True ; with printed shifts: False
+  A3: f-part with the derived shifts is rational with P-side of (5.23): True ; with printed shifts: True
 Printed cross factor of (5.23) wrong for a long neighbour (fix: q -> q_l): True

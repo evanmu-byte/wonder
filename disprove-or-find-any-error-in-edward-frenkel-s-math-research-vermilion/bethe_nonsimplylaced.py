@@ -139,6 +139,29 @@ def part3():
     return res(K * sp.Rational(5, 4), y1) != 0 and res(K * sp.Rational(5, 4), y2) == 0
 
 
+def part4():
+    """The P-side of (5.23) is right in every type: the f-part of A_{i,a}, built from (5.19) with
+    C_ij(q) = [C_ij]_q (i != j), C_ii(q) = [2]_{q_i}, Ctilde = C(q)^-1, and the shifts found in Part 1,
+    reduces to prod_b ((1 - w q_i/b)/(1 - w q_i^-1/b))^{u_{i,b}} iff
+        sum_j M_ij(x) Ctilde_jk(x) = [d_i]_x delta_ik,
+    M_ii = [d_i]_x [2]_{x^{d_i}} (from the q_i^{+-2} self shift), M_ij = -[|(a_i,a_j)|]_x (from Part 1).
+    (With the printed plain-q shifts |C_li| the off-diagonal entries would be -[|C_li|]_x.)"""
+    x = sp.Symbol("x", positive=True)
+    qn = lambda m, t: (t**m - t**-m) / (t - 1 / t)
+    allok = True
+    for name in ("B2", "G2", "B3", "C3", "F4", "A3"):
+        B, d, C = data(TYPES[name]); n = len(d)
+        Cq = sp.Matrix(n, n, lambda i, j: qn(2, x**int(d[i])) if i == j else (-qn(-int(C[i][j]), x) if C[i][j] else 0))
+        Ct = Cq.inv()
+        M = sp.Matrix(n, n, lambda i, j: qn(int(d[i]), x) * qn(2, x**int(d[i])) if i == j else (-qn(int(-B[i][j]), x) if B[i][j] else 0))
+        ok = sp.simplify(M * Ct - sp.diag(*[qn(int(d[i]), x) for i in range(n)])) == sp.zeros(n)
+        Mp = sp.Matrix(n, n, lambda i, j: M[i, j] if i == j else (-qn(-int(C[j][i]), x) if C[j][i] else 0))
+        okp = sp.simplify(Mp * Ct - sp.diag(*[qn(int(d[i]), x) for i in range(n)])) == sp.zeros(n)
+        print("  %s: f-part with the derived shifts is rational with P-side of (5.23): %s ; with printed shifts: %s" % (name, ok, okp))
+        allok = allok and ok
+    return allok
+
+
 if __name__ == "__main__":
     nbad = part1()
     print("Part 2: symbolic pair residues (two neighbour roots)")
@@ -148,4 +171,6 @@ if __name__ == "__main__":
     ok2 = ok2 and all(not p and not f for p, f in ctrl)
     print("Part 3: explicit substitution")
     ok3 = part3()
+    print("Part 4: the left-hand (P) side of (5.23) from f_i of (5.19)")
+    ok3 = part4() and ok3
     print("Printed cross factor of (5.23) wrong for a long neighbour (fix: q -> q_l):", nbad > 0 and ok2 and ok3)
