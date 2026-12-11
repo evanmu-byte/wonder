@@ -34,3 +34,13 @@ applicable weight space (27, 21, 21, 31).
 
 Limits: rank one only; series truncated at z^7 (above every height tested); Bethe check numeric
 (60 digits) and skipped at resonant parameters, where only polynomiality is tested.
+
+## recheck_r9_r11.py — independent re-checks of R11 and R9
+
+R11 (constant a_i in Theorem 5.11): derived from the z = 0 limit of the transfer matrix (not from
+the paper's proof): a_i = q^{-(omega_i, omega)}, with (omega_i, omega) computed from explicit
+Euclidean root vectors. Printed form fails in every rank >= 2 type tried (A2, A3, B2, C2, B3, G2),
+the alpha_j form never fails (C_ij = <alpha_i^vee, alpha_j>). R9 (Example 4.9(ii)): ordinary
+characters force the last factor to be [-omega_2].
+
+    python3 recheck_r9_r11.py            # last line: True; compare output_recheck_r9_r11.txt

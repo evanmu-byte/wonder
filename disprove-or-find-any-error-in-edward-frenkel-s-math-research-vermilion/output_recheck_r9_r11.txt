@@ -1,0 +1,11 @@
+R11 re-check: a_i = q^{-(omega_i, omega)} from the z=0 limit, vs the two formulas
+  A2: 16 (weight, i) pairs; printed (5.21/5.22) wrong in 12; alpha_j form wrong in 0
+  A3: 78 (weight, i) pairs; printed (5.21/5.22) wrong in 70; alpha_j form wrong in 0
+  B2: 16 (weight, i) pairs; printed (5.21/5.22) wrong in 12; alpha_j form wrong in 0
+  C2: 16 (weight, i) pairs; printed (5.21/5.22) wrong in 12; alpha_j form wrong in 0
+  B3: 78 (weight, i) pairs; printed (5.21/5.22) wrong in 70; alpha_j form wrong in 0
+  G2: 16 (weight, i) pairs; printed (5.21/5.22) wrong in 12; alpha_j form wrong in 0
+R9 re-check: ordinary characters of Example 4.9(ii)
+  sl3 L(Y_{1,1}) weights in omega-coordinates: [('-1', '1'), ('0', '-1'), ('1', '0')]
+  terms with [-omega_2] reproduce the character: True ; terms with printed [-omega_1]: False
+R11 correction and R9 correction both confirmed: True
