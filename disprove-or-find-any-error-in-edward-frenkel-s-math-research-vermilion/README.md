@@ -44,3 +44,20 @@ the alpha_j form never fails (C_ij = <alpha_i^vee, alpha_j>). R9 (Example 4.9(ii
 characters force the last factor to be [-omega_2].
 
     python3 recheck_r9_r11.py            # last line: True; compare output_recheck_r9_r11.txt
+
+## bethe_nonsimplylaced.py — the general Bethe equations (5.23) are wrong for long neighbours
+
+Printed (5.23) couples a root w of Q_i to a root y of a neighbour Q_l by
+q^{C_li} (w - y q^{-C_li})/(w - y q^{C_li}) with plain base q (as rendered on p.24 of
+arXiv:1308.3444v4; FR math/9810055 (6.6) is read the same way). Deriving the pole cancellation
+between M and M A_{i,aq_i}^{-1} from the paper's own A_{i,a} and substitution (5.20) gives
+base q_l, i.e. shifts q^{+-(alpha_i,alpha_l)} = q^{+-d_l C_li}. These differ whenever l is a
+long node: B_n, C_n, F4, G2 (14 (i,l) pairs over B2, C2, B3, C3, B4, F4, G2; 0 in A2, A3, D4).
+Symbolically (B2, G2, two neighbour roots), the residue condition divided by the printed factor
+depends on the neighbour roots, so no normalisation of v_i, a_i or P can reconcile them; with
+q_l it is a constant. Controls (short neighbour; A2) agree with the printed formula. Explicit
+substitution, B2, q=2, w=1: after normalising v_2 to agree at y=3, a 5/4 change of twist makes
+printed (5.23) pick y=46/17, which leaves a non-zero residue (defect 271/176) in chi_q(L(Y_{2,1}));
+the q_l equation picks y=224/71 and the residue vanishes. Fix: q^{C_li} -> q_l^{C_li} = q^{B_li}.
+
+    pip install sympy && python3 bethe_nonsimplylaced.py   # last line True; output_bethe_nonsimplylaced.txt
