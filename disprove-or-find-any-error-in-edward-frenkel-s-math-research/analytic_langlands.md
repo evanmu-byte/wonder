@@ -1,0 +1,11 @@
+# Domain bootstrap in the four-point analytic Langlands theorem
+
+In [Etingof–Frenkel–Kazhdan, arXiv:1908.09677v4, §15.3](https://arxiv.org/pdf/1908.09677v4#page=64), the second proof of Theorem 12.1 uses the discrete spectrum of D=L†L with domain H_a^4. To simultaneously diagonalize L on a finite-dimensional D-eigenspace, one first needs L to preserve the eigenspace with its chosen operator domain. Smoothness off the singular points and formal commutation of differential expressions leave a boundary-domain step. On an interval, for example, differentiation commutes with the Dirichlet Laplacian as a differential expression, but sends the Dirichlet eigenfunction sin(x) to cos(x), which violates the Dirichlet boundary condition.
+
+The paper supplies enough Sobolev information to justify that step. Use the characterization after Definition 13.15, which follows from Proposition 13.7. A section in H belongs to H_a^{2m} if its distributional powers under L through order m are in H. Proposition 13.7(vii) gives the local graph-domain equivalence for each of L and L†. Applying it recursively gives the same global characterization with L†. The mixed polynomial characterization implies L and L† both map H_a^{2m} to H_a^{2m−2}.
+
+Let f∈H_a^4 satisfy Df=λf. Suppose inductively f∈H_a^{2m}, with m≥2. Then g=Lf∈H and L†g=λf∈H_a^{2m} as a distribution on the entire curve. Every (L†)^j g through j=m+1 is in H. Hence g∈H_a^{2m+2}. Since Lf=g, every L^j f through j=m+2 is in H and f∈H_a^{2m+4}. This induction puts f in S_a=∩_m H_a^{2m}. The same polynomial characterization shows S_a is invariant under L and L†. Now D(Lf)=L(Df)=λLf and D(L†f)=L†(Df)=λL†f, with both new vectors in the domain of D. Proposition 13.17 identifies the adjoints on this finite-dimensional eigenspace. Consequently L and L† admit the claimed simultaneous orthogonal diagonalization.
+
+The reconstructed domain step uses the global graph-domain characterization and Proposition 15.1. It gives no counterexample to Theorem 12.1. The compactness argument in §15.2 and the separate proof in §16 involve other hypotheses outside this check.
+
+[Definitions 13.15–13.16 and Proposition 13.17](https://arxiv.org/pdf/1908.09677v4#page=59) · [Proposition 15.1](https://arxiv.org/pdf/1908.09677v4#page=63)
