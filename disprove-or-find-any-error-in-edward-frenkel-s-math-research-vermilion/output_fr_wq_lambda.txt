@@ -1,0 +1,8 @@
+B2: 4 steps, each a single A_i(w)^-1: True []
+B3: 6 steps, each a single A_i(w)^-1: True []
+B4: 8 steps, each a single A_i(w)^-1: True []
+C2: 3 steps, each a single A_i(w)^-1: True []
+C3: 5 steps, each a single A_i(w)^-1: True []
+C4: 7 steps, each a single A_i(w)^-1: True []
+D4: 8 steps, each a single A_i(w)^-1: True []
+D5: 10 steps, each a single A_i(w)^-1: True []

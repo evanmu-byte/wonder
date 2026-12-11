@@ -152,3 +152,8 @@ The A_l formula and all four D_l formulas disagree in every entry, for every ran
 after dividing by (q t^-1 - q^-1 t), the factor the C_l formula has. Smallest witness, A_1: M = 1/(q t^-1 + q^-1 t)
 = qt/(q^2+t^2), while the printed formula gives (q^2 - t^2)/(q^2 + t^2).
     python3 fr_wq_appendixC.py
+
+## fr_wq_lambda.py — FR q-alg/9708006 Sect. 5.1 currents Lambda_i(z) (hold)
+
+For B_l, C_l (l=2..4) and D_l (l=4,5), every consecutive pair of the printed Lambda's (including the D_l diamond)
+differs by a single A_i(w)^-1 with A_i read off C(q,t), so the (q,t)-exponents are consistent. Nothing found.
