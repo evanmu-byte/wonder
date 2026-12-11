@@ -1,0 +1,16 @@
+A2 d=[1, 1]  highest Y_{1,q^0} : 3 monomials, dim 3 (expected 3: True) control
+A2 d=[1, 1]  highest Y_{1,q^0} Y_{1,q^2} : 6 monomials, dim 6 (expected 6: True) control KR
+B2 d=[2, 1]  highest Y_{1,q^0} : 5 monomials, dim 5  
+B2 d=[2, 1]  highest Y_{2,q^0} : 4 monomials, dim 4  
+C2 d=[1, 2]  highest Y_{1,q^0} : 4 monomials, dim 4  
+C2 d=[1, 2]  highest Y_{2,q^0} : 5 monomials, dim 5  
+C3 d=[1, 1, 2]  highest Y_{1,q^0} : 6 monomials, dim 6  
+C3 d=[1, 1, 2]  highest Y_{2,q^0} : 14 monomials, dim 14  
+C3 d=[1, 1, 2]  highest Y_{3,q^0} : 14 monomials, dim 14  
+G2 d=[1, 3]  highest Y_{1,q^0} : 7 monomials, dim 7  
+G2 d=[1, 3]  highest Y_{2,q^0} : 15 monomials, dim 15  
+G2 d=[1, 3]  highest Y_{1,q^0} Y_{1,q^2} Y_{1,q^4} : 125 monomials, dim 133  KR, short node, Y_{s,1}Y_{s,q^2}Y_{s,q^4}
+B2 d=[2, 1]  highest Y_{2,q^0} Y_{2,q^2} : 11 monomials, dim 11  KR short node
+B2 d=[2, 1]  highest Y_{1,q^0} Y_{1,q^4} : 14 monomials, dim 14  KR long node
+C2 d=[1, 2]  highest Y_{1,q^0} Y_{1,q^2} : 11 monomials, dim 11  KR short node
+C2 d=[1, 2]  highest Y_{2,q^0} Y_{2,q^4} : 14 monomials, dim 14  KR long node

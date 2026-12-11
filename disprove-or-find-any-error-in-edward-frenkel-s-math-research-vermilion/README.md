@@ -68,3 +68,12 @@ sum_j M_ij(x) Ctilde_jk(x) = [d_i]_x delta_ik holds for M built from the derived
 F4, A3, and fails for the printed shifts in every non-simply-laced type. FR math/9810055v5 (6.6), p.31,
 visibly prints the same plain-q cross factor (with q_i in the self factor) and says it comes from the
 same M / M A^{-1}_{i,aq_i} cancellations, with substitution shifts in q_i (Sec. 6.1).
+
+## fm_algorithm.py — Frenkel–Mukhin algorithm vs explicit data of FH arXiv:0902.0447
+
+Frenkel–Mukhin algorithm with multiplicities, paper's A_{i,a} convention. Reproduces every dimension
+in 0902.0447 that the algorithm reaches: B2/C2 fundamentals 5 and 4, the 11-dim KR module, C3
+fundamental 14, G2 fundamentals 7 and 15, the 133-dim G2 KR module Y_{2,1}Y_{2,q^2}Y_{2,q^4}; the
+7 monomials of the G2 fundamental printed in Sec. 6.2 match term by term (node 2 short). The
+195-dim C2 module of Sec. 4.4 is not special, as the paper says, so the algorithm stops there.
+Nothing found. Run: python3 fm_algorithm.py   (-v lists monomials; compare output_fm.txt)
