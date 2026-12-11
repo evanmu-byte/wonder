@@ -1,0 +1,28 @@
+  decomposition sanity (A2, W_1 node 1): [(), ((0, 0),), ((0, 0), (1, 1))]
+  A2 node 1 (d=1) k=1: dim 3; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  A2 node 1 (d=1) k=2: dim 6; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  A2 node 1 (d=1) k=3: dim 10; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B2 node 1 (d=2) k=1: dim 5; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B2 node 1 (d=2) k=2: dim 14; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B2 node 1 (d=2) k=3: dim 30; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B2 node 2 (d=1) k=1: dim 4; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B2 node 2 (d=1) k=2: dim 11; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B2 node 2 (d=1) k=3: dim 24; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C2 node 1 (d=1) k=1: dim 4; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C2 node 1 (d=1) k=2: dim 11; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C2 node 1 (d=1) k=3: dim 24; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C2 node 2 (d=2) k=1: dim 5; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C2 node 2 (d=2) k=2: dim 14; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C2 node 2 (d=2) k=3: dim 30; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  G2 node 1 (d=1) k=1: dim 7; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  G2 node 1 (d=1) k=2: dim 34; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  G2 node 1 (d=1) k=3: dim 133; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  G2 node 2 (d=3) k=1: dim 15; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  G2 node 2 (d=3) k=2: dim 92; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B3 node 3 (d=1) k=1: dim 8; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  B3 node 3 (d=1) k=2: dim 42; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C3 node 3 (d=2) k=1: dim 14; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  C3 node 3 (d=2) k=2: dim 84; chi~(W_{k-1}) <= chi~(W_k): True; new terms divisible by A_{i,a}..A_{i,aq_i^{2-2k}}: True; Lemma 4.5: True
+  negative control 'plain q spacing' rejected in 6 of 6 applicable cases
+  negative control 'one factor too many' rejected in 24 of 24 applicable cases
+Lemma 4.5 and (4.15) hold in every non-simply-laced case tested: True

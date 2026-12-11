@@ -83,3 +83,13 @@ Nothing found. Run: python3 fm_algorithm.py   (-v lists monomials; compare outpu
 The printed closed formulas for chi_q(V_{omega_1}(a)) in types B_l and C_l agree exactly (as
 multisets of monomials) with the Frenkel–Mukhin algorithm for l = 2..6. Nothing found.
     python3 fr_first_fundamental.py      # last line True
+
+## kr_recursion.py — Lemma 4.5 and (4.15) of 1308.3444v4 in non-simply-laced types
+
+Normalised q-characters of KR modules W^{(i)}_{k,aq_i^{1-2k}} from the FM algorithm, written in
+A^{-1}'s, for B2, C2 (both nodes, k<=3), G2 (short k<=3, long k<=2), B3 and C3 (end node, k<=2),
+A2 control. In all 24 (type, node, k) cases: chi~(W_{k-1}) <= chi~(W_k), every new monomial is
+divisible by (A_{i,a} A_{i,aq_i^-2} ... A_{i,aq_i^{2-2k}})^{-1}, and Lemma 4.5 holds for all K<=k.
+Negative controls rejected everywhere: plain-q spacing (6/6 long-node cases), one factor too many
+(24/24). Nothing found.
+    python3 kr_recursion.py          # ~1 min; last line True
