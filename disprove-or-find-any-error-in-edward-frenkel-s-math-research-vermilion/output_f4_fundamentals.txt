@@ -1,0 +1,5 @@
+([2, 2, 1, 1], [[2, -1, 0, 0], [-1, 2, -1, 0], [0, -2, 2, -1], [0, 0, -1, 2]])
+F4 node 1 dim 53 expected 53 True 0.0 s
+F4 node 4 dim 26 expected 27 False 0.0 s
+F4 node 3 dim 299 expected 300 False 0.2 s
+dim 26 zero-weight mult 2 nonzero weights = 24 short roots: True all mult 1: True

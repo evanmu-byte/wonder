@@ -110,3 +110,10 @@ with no form of the extra term assumed: it must be non-negative, have one domina
 and equal the q-character of the tensor product of KR modules read off that monomial. 21 cases (A2
 control; B2, C2 all nodes k<=2; G2 k<=2 short, k=1 long; B3, C3 all nodes k=1, end node k=2): all hold.
     python3 tsystem_attack.py        # last line True; compare output_tsystem.txt
+
+## F4 fundamentals (output_f4_fundamentals.txt)
+
+Speciality of fundamental modules (FM / Nakajima / Hernandez), relied on throughout: the FM algorithm
+terminates for F4 nodes 1, 3, 4 with dims 53, 299, 26. My first guess of 27/300 was wrong; the 26-dim
+q-character has exactly the character of V(omega_4) (24 short roots + zero weight twice), i.e.
+W^(4)_1 = V(omega_4), and 299 = 273 + 26 = V(omega_3) + V(omega_4). Nothing found.
