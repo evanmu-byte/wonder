@@ -117,3 +117,13 @@ Speciality of fundamental modules (FM / Nakajima / Hernandez), relied on through
 terminates for F4 nodes 1, 3, 4 with dims 53, 299, 26. My first guess of 27/300 was wrong; the 26-dim
 q-character has exactly the character of V(omega_4) (24 short roots + zero weight twice), i.e.
 W^(4)_1 = V(omega_4), and 299 = 273 + 26 = V(omega_3) + V(omega_4). Nothing found.
+
+## fr_D_series.py — FR math/9810055 Sec 5.4.4 (D_l): misprinted exponent
+
+Printed (p.28, rendered PDF): Lambda_{(l-1)bar,a} = Y_{l-2,aq^{l-1}} Y_{l-1,aq^l}^{-1} Y_{l,aq^l}. With the last factor
+as printed the formula disagrees with the FM q-character for every l = 4..7 (e.g. D4: Y_{2,q^3}Y_{3,q^4}^{-1}Y_{4,q^4}
+is not a monomial of chi_q(V_{omega_1})); with Y_{l,aq^l}^{-1} it agrees exactly, and so does the paper's own
+"equivalently" line Lambda_{(l-1)bar,a} = Lambda_{lbar,a} A^{-1}_{l-1,aq^{l-1}}. The printed monomial also has the wrong
+weight (-omega_{l-1}+omega_l instead of omega_{l-2}-omega_{l-1}-omega_l = -eps_{l-1}). One-exponent misprint.
+The A_l formula (5.4.1) agrees for l = 2..6.
+    python3 fr_D_series.py

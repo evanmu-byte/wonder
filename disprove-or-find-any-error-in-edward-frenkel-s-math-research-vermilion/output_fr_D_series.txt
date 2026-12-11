@@ -1,0 +1,14 @@
+D4: FM dim 8; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
+D5: FM dim 10; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
+D6: FM dim 12; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
+D7: FM dim 14; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
+A2: FM dim 3; printed A_l formula matches: True
+A3: FM dim 4; printed A_l formula matches: True
+A4: FM dim 5; printed A_l formula matches: True
+A5: FM dim 6; printed A_l formula matches: True
+A6: FM dim 7; printed A_l formula matches: True
+D4 node 1: dim 8; unique dominant True; others right-negative True; lowest = Y_{1,q^6}^-1 True 
+D4 node 2: dim 29; unique dominant True; others right-negative True; lowest = Y_{2,q^6}^-1 True 
+D4 node 3: dim 8; unique dominant True; others right-negative True; lowest = Y_{3,q^6}^-1 True 
+D4 node 4: dim 8; unique dominant True; others right-negative True; lowest = Y_{4,q^6}^-1 True 
+D4: printed Lambda_{3bar} = Y_{2,q^3} Y_{3,q^4}^-1 Y_{4,q^4} occurs in chi_q: False
