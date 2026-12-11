@@ -1,0 +1,23 @@
+A2: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+A2: M symmetric True; entries (i<=j) disagreeing with Appendix C: [(1, 1), (1, 2), (2, 2)]; det C(q,t) printed: True
+A3: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+A3: M symmetric True; entries (i<=j) disagreeing with Appendix C: [(1, 1), (1, 2), (1, 3), (2, 2), (2, 3), (3, 3)]; det C(q,t) printed: True
+A4: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+A4: M symmetric True; entries (i<=j) disagreeing with Appendix C: [(1, 1), (1, 2), (1, 3), (1, 4), (2, 2), (2, 3), (2, 4), (3, 3), (3, 4), (4, 4)]; det C(q,t) printed: True
+B2: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+B2: M symmetric True; entries (i<=j) disagreeing with Appendix C: []; det C(q,t) printed: True
+B3: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+B3: M symmetric True; entries (i<=j) disagreeing with Appendix C: []; det C(q,t) printed: True
+B4: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+B4: M symmetric True; entries (i<=j) disagreeing with Appendix C: []; det C(q,t) printed: True
+C2: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+C2: M symmetric True; entries (i<=j) disagreeing with Appendix C: []; det C(q,t) printed: True
+C3: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+C3: M symmetric True; entries (i<=j) disagreeing with Appendix C: []; det C(q,t) printed: True
+C4: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+C4: M symmetric True; entries (i<=j) disagreeing with Appendix C: []; det C(q,t) printed: True
+D4: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+D4: M symmetric True; entries (i<=j) disagreeing with Appendix C: [(1, 1), (1, 2), (1, 3), (1, 4), (2, 2), (2, 3), (2, 4), (3, 3), (3, 4), (4, 4)]
+D5: after dividing the printed A/D formulas by (q t^-1 - q^-1 t) all entries agree: True
+D5: M symmetric True; entries (i<=j) disagreeing with Appendix C: [(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (2, 2), (2, 3), (2, 4), (2, 5), (3, 3), (3, 4), (3, 5), (4, 4), (4, 5), (5, 5)]
+A1 witness: C = q/t + t/q, so M = 1/C = q*t/(q**2 + t**2) ; printed A_l formula at l=1 gives (q**2 - t**2)/(q**2 + t**2)

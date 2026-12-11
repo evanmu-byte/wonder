@@ -143,3 +143,12 @@ polynomial (B2: det C(q) = (q^2+1)(q^4-q^2+1)/q^3 = q^3+q^-3, which does not div
 The correct entry is d(q) = q^{2l-1} + q^{-(2l-1)} (= det C(q), the minimal denominator), which satisfies every
 claim of the lemma for l = 2..6. All other listed d(q) (A, C, D, E6-E8, F4, G2) satisfy the lemma.
     python3 fm_lemma11.py      # compare output_fm_lemma11.txt
+
+## fr_wq_appendixC.py — Frenkel–Reshetikhin q-alg/9708006 (deformed W-algebras), Appendix C: A_l and D_l M(q,t) wrong
+
+M(q,t) = D(q,t) C(q,t)^-1, C_ij(q,t) = (q^{r_i}t^-1 + q^{-r_i}t) delta_ij - [I_ij]_q. The typeset Appendix C (p.31)
+formulas for B_l and C_l agree exactly with the symbolic inverse (l = 2..4), as do the determinants of Sect. 2.1.
+The A_l formula and all four D_l formulas disagree in every entry, for every rank tested (A2-A4, D4-D6); all agree
+after dividing by (q t^-1 - q^-1 t), the factor the C_l formula has. Smallest witness, A_1: M = 1/(q t^-1 + q^-1 t)
+= qt/(q^2+t^2), while the printed formula gives (q^2 - t^2)/(q^2 + t^2).
+    python3 fr_wq_appendixC.py
