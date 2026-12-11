@@ -1,3 +1,14 @@
+B2: FM dim 5, printed 5 terms, identical multisets: True
+B3: FM dim 7, printed 7 terms, identical multisets: True
+B4: FM dim 9, printed 9 terms, identical multisets: True
+B5: FM dim 11, printed 11 terms, identical multisets: True
+B6: FM dim 13, printed 13 terms, identical multisets: True
+C2: FM dim 4, printed 4 terms, identical multisets: True
+C3: FM dim 6, printed 6 terms, identical multisets: True
+C4: FM dim 8, printed 8 terms, identical multisets: True
+C5: FM dim 10, printed 10 terms, identical multisets: True
+C6: FM dim 12, printed 12 terms, identical multisets: True
+FR 5.4.2/5.4.3 printed formulas agree with FM for l=2..6: True
 D4: FM dim 8; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
 D5: FM dim 10; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
 D6: FM dim 12; printed with Y_{l,aq^l}^-1: True; with Y_{l,aq^l}^{+1}: False
@@ -7,8 +18,3 @@ A3: FM dim 4; printed A_l formula matches: True
 A4: FM dim 5; printed A_l formula matches: True
 A5: FM dim 6; printed A_l formula matches: True
 A6: FM dim 7; printed A_l formula matches: True
-D4 node 1: dim 8; unique dominant True; others right-negative True; lowest = Y_{1,q^6}^-1 True 
-D4 node 2: dim 29; unique dominant True; others right-negative True; lowest = Y_{2,q^6}^-1 True 
-D4 node 3: dim 8; unique dominant True; others right-negative True; lowest = Y_{3,q^6}^-1 True 
-D4 node 4: dim 8; unique dominant True; others right-negative True; lowest = Y_{4,q^6}^-1 True 
-D4: printed Lambda_{3bar} = Y_{2,q^3} Y_{3,q^4}^-1 Y_{4,q^4} occurs in chi_q: False
