@@ -77,3 +77,9 @@ fundamental 14, G2 fundamentals 7 and 15, the 133-dim G2 KR module Y_{2,1}Y_{2,q
 7 monomials of the G2 fundamental printed in Sec. 6.2 match term by term (node 2 short). The
 195-dim C2 module of Sec. 4.4 is not special, as the paper says, so the algorithm stops there.
 Nothing found. Run: python3 fm_algorithm.py   (-v lists monomials; compare output_fm.txt)
+
+## fr_first_fundamental.py — FR math/9810055 Sec. 5.4.2/5.4.3 general B_l, C_l formulas
+
+The printed closed formulas for chi_q(V_{omega_1}(a)) in types B_l and C_l agree exactly (as
+multisets of monomials) with the Frenkel–Mukhin algorithm for l = 2..6. Nothing found.
+    python3 fr_first_fundamental.py      # last line True
