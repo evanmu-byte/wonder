@@ -1,0 +1,2 @@
+python-flint>=0.6
+mpmath>=1.3
