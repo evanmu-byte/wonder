@@ -102,3 +102,11 @@ non-zero roots avoiding b_j q^{+-R_j}) decided from discriminant and values. Mat
 eigenvalues of f^-1 t_V from higher_spin_attack.py. 17 sectors (spins 1/2..3/2, up to 3 magnons):
 #admissible solutions = #distinct eigenvalues = dim, every eigenvalue is a solution. No counterexample.
     python3 completeness_attack.py   (slow: ~10 min; compare output_completeness.txt)
+
+## tsystem_attack.py — the T-system for KR modules (a result FH rely on), non-simply-laced
+
+chi_q(W_k(a)) chi_q(W_k(aq_i^2)) - chi_q(W_{k+1}(a)) chi_q(W_{k-1}(aq_i^2)) computed from FM q-characters,
+with no form of the extra term assumed: it must be non-negative, have one dominant highest monomial,
+and equal the q-character of the tensor product of KR modules read off that monomial. 21 cases (A2
+control; B2, C2 all nodes k<=2; G2 k<=2 short, k=1 long; B3, C3 all nodes k=1, end node k=2): all hold.
+    python3 tsystem_attack.py        # last line True; compare output_tsystem.txt
