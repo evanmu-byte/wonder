@@ -1,0 +1,43 @@
+A2: Lemma 1.1 holds with symmetric d(q): True
+A3: Lemma 1.1 holds with symmetric d(q): True
+A4: Lemma 1.1 holds with symmetric d(q): True
+A5: Lemma 1.1 holds with symmetric d(q): True
+B2: Lemma 1.1 holds with symmetric d(q): False ; with the asymmetric reading q^{2l-1}+...+q^{-2l-1}: False
+B3: Lemma 1.1 holds with symmetric d(q): False ; with the asymmetric reading q^{2l-1}+...+q^{-2l-1}: False
+B4: Lemma 1.1 holds with symmetric d(q): False ; with the asymmetric reading q^{2l-1}+...+q^{-2l-1}: False
+B5: Lemma 1.1 holds with symmetric d(q): False ; with the asymmetric reading q^{2l-1}+...+q^{-2l-1}: False
+C2: Lemma 1.1 holds with symmetric d(q): True
+C3: Lemma 1.1 holds with symmetric d(q): True
+C4: Lemma 1.1 holds with symmetric d(q): True
+C5: Lemma 1.1 holds with symmetric d(q): True
+D4: Lemma 1.1 holds with symmetric d(q): True
+D5: Lemma 1.1 holds with symmetric d(q): True
+D6: Lemma 1.1 holds with symmetric d(q): True
+E6: Lemma 1.1 holds with symmetric d(q): True
+E7: Lemma 1.1 holds with symmetric d(q): True
+E8: Lemma 1.1 holds with symmetric d(q): True
+F4: Lemma 1.1 holds with symmetric d(q): True
+G2: Lemma 1.1 holds with symmetric d(q): True
+Lemma 1.1 holds for every listed d(q) (symmetric readings): False
+Minimality (listed d / lcm of denominators, up to a power of q):
+  A2: listed d / minimal = q**(-2)
+  A3: listed d / minimal = q**(-3)
+  A4: listed d / minimal = q**(-4)
+  B2: listed d / minimal = (q**4 - q**3 + q**2 - q + 1)*(q**4 + q**3 + q**2 + q + 1)/(q**5*(q**2 + 1)*(q**4 - q**2 + 1))
+  B3: listed d / minimal = (q**6 - q**5 + q**4 - q**3 + q**2 - q + 1)*(q**6 + q**5 + q**4 + q**3 + q**2 + q + 1)/(q**7*(q**2 + 1)*(q**8 - q**6 + q**4 - q**2 + 1))
+  B4: listed d / minimal = (q**2 - q + 1)*(q**2 + q + 1)*(q**6 - q**3 + 1)*(q**6 + q**3 + 1)/(q**9*(q**2 + 1)*(q**12 - q**10 + q**8 - q**6 + q**4 - q**2 + 1))
+  C2: listed d / minimal = q**(-3)
+  C3: listed d / minimal = q**(-4)
+  C4: listed d / minimal = q**(-5)
+  D4: listed d / minimal = (q**2 + 1)/q**4
+  D5: listed d / minimal = q**(-5)
+  E6: listed d / minimal = (q**4 + 1)/q**8
+  E7: listed d / minimal = (q**2 + 1)*(q**4 - q**2 + 1)/q**10
+  E8: listed d / minimal = (q**2 + 1)**2*(q**4 - q**2 + 1)*(q**8 - q**6 + q**4 - q**2 + 1)/q**16
+  F4: listed d / minimal = (q**2 + 1)*(q**4 - q**2 + 1)/q**9
+  G2: listed d / minimal = (q**4 + 1)/q**6
+  B2: corrected d = q^{2l-1}+q^{-(2l-1)} satisfies Lemma 1.1: True ; equals minimal: q**(-3)
+  B3: corrected d = q^{2l-1}+q^{-(2l-1)} satisfies Lemma 1.1: True ; equals minimal: q**(-5)
+  B4: corrected d = q^{2l-1}+q^{-(2l-1)} satisfies Lemma 1.1: True ; equals minimal: q**(-7)
+  B5: corrected d = q^{2l-1}+q^{-(2l-1)} satisfies Lemma 1.1: True ; equals minimal: q**(-9)
+  B6: corrected d = q^{2l-1}+q^{-(2l-1)} satisfies Lemma 1.1: True ; equals minimal: q**(-11)

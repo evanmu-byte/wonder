@@ -127,3 +127,19 @@ is not a monomial of chi_q(V_{omega_1})); with Y_{l,aq^l}^{-1} it agrees exactly
 weight (-omega_{l-1}+omega_l instead of omega_{l-2}-omega_{l-1}-omega_l = -eps_{l-1}). One-exponent misprint.
 The A_l formula (5.4.1) agrees for l = 2..6.
     python3 fr_D_series.py
+
+## fm_theorem67.py — Frenkel–Mukhin math/9911112 Thm 6.7 window, Remarks 6.2, 6.6 (hold)
+
+Products chi_q(V_i(1)) chi_q(V_j(q^k)) in B2, B3, B4, C3, C4, D4, G2: extra dominant monomials (necessary for
+reducibility) occur only for 2 <= |k| <= r^vee h^vee, as Thm 6.7 requires; Remarks 6.2 and 6.6 hold. Nothing found.
+
+## fm_lemma11.py — Frenkel–Mukhin math/9911112 Lemma 1.1: the B_l denominator d(q) is wrong
+
+Lemma 1.1: every entry of Ctilde(q) = C(q)^-1 is Ctilde'_ij(q)/d(q), Ctilde' a symmetric Laurent polynomial with
+non-negative coefficients of lower degree; the proof lists the "minimal choice" of d(q) per type. Typeset p.4 prints
+B_l: d(q) = q^{2l-1} + q^{2l-3} + ... + q^{-2l-1} (an arithmetic sum, with an asymmetric endpoint although the lemma
+asserts symmetry). Neither that nor its symmetric version q^{2l-1}+...+q^{-(2l-1)} works: d*Ctilde_ij is not a Laurent
+polynomial (B2: det C(q) = (q^2+1)(q^4-q^2+1)/q^3 = q^3+q^-3, which does not divide (q^2+1)(q^4+1)/q^3).
+The correct entry is d(q) = q^{2l-1} + q^{-(2l-1)} (= det C(q), the minimal denominator), which satisfies every
+claim of the lemma for l = 2..6. All other listed d(q) (A, C, D, E6-E8, F4, G2) satisfy the lemma.
+    python3 fm_lemma11.py      # compare output_fm_lemma11.txt

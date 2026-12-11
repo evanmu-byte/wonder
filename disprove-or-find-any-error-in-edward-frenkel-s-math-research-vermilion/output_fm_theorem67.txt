@@ -1,0 +1,8 @@
+B2 (r h^v = 6): extra dominant monomials only inside 2<=|k|<=6: True []; |k| values with extra dominants: [2, 4, 5, 6]; Remark 6.2: True; Remark 6.6: True
+B3 (r h^v = 10): extra dominant monomials only inside 2<=|k|<=10: True []; |k| values with extra dominants: [2, 4, 5, 6, 7, 8, 9, 10]; Remark 6.2: True; Remark 6.6: True
+C3 (r h^v = 8): extra dominant monomials only inside 2<=|k|<=8: True []; |k| values with extra dominants: [2, 3, 4, 5, 6, 7, 8]; Remark 6.2: True; Remark 6.6: True
+D4 (r h^v = 6): extra dominant monomials only inside 2<=|k|<=6: True []; |k| values with extra dominants: [2, 3, 4, 5, 6]; Remark 6.2: True; Remark 6.6: True
+G2 (r h^v = 12): extra dominant monomials only inside 2<=|k|<=12: True []; |k| values with extra dominants: [2, 6, 7, 8, 10, 11, 12]; Remark 6.2: True; Remark 6.6: True
+C4 (r h^v = 10): extra dominant monomials only inside 2<=|k|<=10: True []; |k| values with extra dominants: [2, 3, 4, 5, 6, 7, 8, 9, 10]; Remark 6.2: True; Remark 6.6: True
+B4 (r h^v = 14): extra dominant monomials only inside 2<=|k|<=14: True []; |k| values with extra dominants: [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]; Remark 6.2: True; Remark 6.6: True
+FM Thm 6.7 window, Remarks 6.2, 6.6 hold in every tested case: True
