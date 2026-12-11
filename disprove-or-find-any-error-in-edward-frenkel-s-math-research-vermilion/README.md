@@ -157,3 +157,12 @@ after dividing by (q t^-1 - q^-1 t), the factor the C_l formula has. Smallest wi
 
 For B_l, C_l (l=2..4) and D_l (l=4,5), every consecutive pair of the printed Lambda's (including the D_l diamond)
 differs by a single A_i(w)^-1 with A_i read off C(q,t), so the (q,t)-exponents are consistent. Nothing found.
+
+## dilog_check.py, dilog_46.py — Frenkel–Szenes hep-th/9506215 (TBA and dilogarithm identities I)
+
+Theorem 2 ((A_n,A_1) dilogarithm identity, random positive Y-system data), Theorem 1 (periodicity) and the closed-form
+sum used in its proof hold to ~50 digits for n = 1..8. Formula (4.6) is misprinted: typeset (p.12) as
+X(i,j)_0 = 1 - sin^2(pi/(n+3))/sin^2(pi(i+1)/(n+3)), i in Z, j = 1..n, right after the text says X(i,j)_0 is
+i-independent. As printed it is undefined at i = n+2 and fails X(j)^2 = prod_l (1-X(l))^{A_jl} at almost every i;
+with j in place of i it solves the system, lies in (0,1), and gives the value n(n+1) pi^2/6 of Theorem 2.
+    python3 dilog_check.py ; python3 dilog_46.py

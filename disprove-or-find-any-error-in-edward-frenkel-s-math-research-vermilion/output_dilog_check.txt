@@ -1,0 +1,9 @@
+n=1: (a) |sum/(pi^2/6) - 2n/(n+3)| = 0.0 ; periodicity defect 0.0 ; Y-system dilog sum / (pi^2/6) = 2.0 (claim 2)
+n=2: (a) |sum/(pi^2/6) - 2n/(n+3)| = 0.0 ; periodicity defect 0.0 ; Y-system dilog sum / (pi^2/6) = 6.0 (claim 6)
+n=3: (a) |sum/(pi^2/6) - 2n/(n+3)| = 1.34e-51 ; periodicity defect 2.14e-50 ; Y-system dilog sum / (pi^2/6) = 12.0 (claim 12)
+n=4: (a) |sum/(pi^2/6) - 2n/(n+3)| = 0.0 ; periodicity defect 8.55e-50 ; Y-system dilog sum / (pi^2/6) = 20.0 (claim 20)
+n=5: (a) |sum/(pi^2/6) - 2n/(n+3)| = 0.0 ; periodicity defect 6.84e-49 ; Y-system dilog sum / (pi^2/6) = 30.0 (claim 30)
+n=6: (a) |sum/(pi^2/6) - 2n/(n+3)| = 2.67e-51 ; periodicity defect 6.84e-49 ; Y-system dilog sum / (pi^2/6) = 42.0 (claim 42)
+n=7: (a) |sum/(pi^2/6) - 2n/(n+3)| = 2.67e-51 ; periodicity defect 2.19e-47 ; Y-system dilog sum / (pi^2/6) = 56.0 (claim 56)
+n=8: (a) |sum/(pi^2/6) - 2n/(n+3)| = 2.67e-51 ; periodicity defect 5.47e-48 ; Y-system dilog sum / (pi^2/6) = 72.0 (claim 72)
+all hold: True

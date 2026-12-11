@@ -1,0 +1,6 @@
+n=1: j-form solves the system (residual 0.0), in (0,1): True, sum over (n+3)n terms /(pi^2/6) = 2.0 (Thm 2: 2) | printed i-form fails at i in 1..n+3: 3 of 4
+n=2: j-form solves the system (residual 5.74e-42), in (0,1): True, sum over (n+3)n terms /(pi^2/6) = 6.0 (Thm 2: 6) | printed i-form fails at i in 1..n+3: 3 of 5
+n=3: j-form solves the system (residual 3.44e-41), in (0,1): True, sum over (n+3)n terms /(pi^2/6) = 12.0 (Thm 2: 12) | printed i-form fails at i in 1..n+3: 6 of 6
+n=4: j-form solves the system (residual 8.61e-41), in (0,1): True, sum over (n+3)n terms /(pi^2/6) = 20.0 (Thm 2: 20) | printed i-form fails at i in 1..n+3: 7 of 7
+n=5: j-form solves the system (residual 2.87e-41), in (0,1): True, sum over (n+3)n terms /(pi^2/6) = 30.0 (Thm 2: 30) | printed i-form fails at i in 1..n+3: 8 of 8
+n=6: j-form solves the system (residual 6.89e-41), in (0,1): True, sum over (n+3)n terms /(pi^2/6) = 42.0 (Thm 2: 42) | printed i-form fails at i in 1..n+3: 9 of 9
