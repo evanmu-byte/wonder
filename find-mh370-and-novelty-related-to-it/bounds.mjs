@@ -37,4 +37,5 @@ function boundaryTests(){
   return rows
 }
 function run(){save('bounds',boundaryTests())}
-run()
+export {nearest}
+if(import.meta.url===new URL('file:'+process.argv[1]).href)run()
