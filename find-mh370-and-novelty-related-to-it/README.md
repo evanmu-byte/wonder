@@ -1,5 +1,7 @@
 # MH370 | Later survey overlap audit
 
+**[February mission-record lookup](RECORDS.md)** — A 2.50 km² map intersection for 26 February 2025, with a [GeoJSON filter](results/records.geojson) and sensitivity tests.
+
 **[2018 held-out controls](CONTROLS.md)** — Small ship buffers miss most mapped shading.
 
 **[Satellite time check](LIGHTS.md)** — Four January lights align within 0.27 km. The fifth misses by 62.33 km.
