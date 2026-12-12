@@ -78,3 +78,16 @@ Run `.env/bin/python analogues.py` (network required, about 13 minutes with cach
 * [USGS ComCat](https://earthquake.usgs.gov/fdsnws/event/1/) returned 2,121 M≥4 records. Require one reviewed earthquake within 30 s and 75 km, then remove duplicated matched USGS IDs. 1,658 matches. Recompute all ranges, timing and bearings with those origins. Catalogues can share inputs. These are overlapping sensitivity samples. The alternative ISC and all sets use bulletin prime origins regardless of magnitude, including suspected earthquakes. The sector choices are exploratory and reflect available coverage.
 * For each pick let e = measured minus true bearing, and v = source-receiver distance / (arrival minus origin). Intersect the hypothesized true ray 268.24° − e with the chosen arc. Margin in seconds = 1173 − intersection range / v. Nonnegative permits the first log-on time, ≥8 s the second (whole-second labels). Alternative fixed-residual test transfers measured travel time minus predicted time at 1482 m/s unchanged. GAproxy uses 12.192 km height and +20 µs per R33, not a physical adjustment to measured BTO.
 * This tests only how hard it is to explain an early pick at an arc point. It does not fit aircraft motion. Earthquake conversion points, multipath, different timing algorithms, signal strength, uneven source geography and correlated events all limit transfer. Counts are **not** probabilities for an aircraft. The most favourable controls might involve phase association errors. They are retained.
+
+## Test all 19 published arrivals against satellite timing and Doppler
+
+[Methods, results and limits](REACH.md) · [motion screen](results/reach.csv) · [sensitivity](results/refinements.csv) · [direction change](results/turn.csv) · [Perth test](results/perth.csv).
+
+```sh
+.env/bin/python reach.py
+.env/bin/python turn.py
+.env/bin/python refinements.py
+.env/bin/python perth.py
+```
+
+Only 00:40:34 (303.28°) passes a conditional test requiring the **average** descent after 00:19:37 to be at least the low end of the instantaneous Doppler estimate. It requires a change of horizontal direction and shows no unusual low-frequency peak at Perth. Relaxing descent or propagation assumptions changes the shortlist. This is not evidence of a crash at the inferred coordinates.
