@@ -1,0 +1,967 @@
+[
+  {
+    "site": 1,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 2.5,
+    "step": 0.5,
+    "predictedKm2": 3944.5,
+    "coreFraction": 0.2719549,
+    "fixed": {
+      "actual": 0.8416783,
+      "n": 999,
+      "mean": 0.8259527,
+      "low": 0.7973329,
+      "high": 0.8561978,
+      "delta": 0.0157256,
+      "atLeast": 151
+    },
+    "equalArea": {
+      "actual": 0.8416783,
+      "n": 999,
+      "mean": 0.8312039,
+      "low": 0.8036228,
+      "high": 0.8599481,
+      "delta": 0.0104744,
+      "atLeast": 231
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.2803743,
+      "low": 1.2113703,
+      "high": 1.3496641,
+      "delta": -0.2803743,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 1,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 5,
+    "step": 0.5,
+    "predictedKm2": 11158.25,
+    "coreFraction": 0.2719549,
+    "fixed": {
+      "actual": 0.7805884,
+      "n": 999,
+      "mean": 0.7741009,
+      "low": 0.7442591,
+      "high": 0.8058686,
+      "delta": 0.0064874,
+      "atLeast": 330
+    },
+    "equalArea": {
+      "actual": 0.7805884,
+      "n": 999,
+      "mean": 0.7923952,
+      "low": 0.7629171,
+      "high": 0.8218325,
+      "delta": -0.0118068,
+      "atLeast": 781
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.3444239,
+      "low": 1.2679856,
+      "high": 1.4196447,
+      "delta": -0.3444239,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 1,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 10,
+    "step": 0.5,
+    "predictedKm2": 27302.75,
+    "coreFraction": 0.2719549,
+    "fixed": {
+      "actual": 0.6805725,
+      "n": 999,
+      "mean": 0.6552141,
+      "low": 0.6293391,
+      "high": 0.6846739,
+      "delta": 0.0253584,
+      "atLeast": 40
+    },
+    "equalArea": {
+      "actual": 0.6805725,
+      "n": 999,
+      "mean": 0.7024249,
+      "low": 0.6749308,
+      "high": 0.7296913,
+      "delta": -0.0218524,
+      "atLeast": 940
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.2383942,
+      "low": 1.1745154,
+      "high": 1.3000705,
+      "delta": -0.2383942,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 1,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 15,
+    "step": 0.5,
+    "predictedKm2": 41787.75,
+    "coreFraction": 0.2719549,
+    "fixed": {
+      "actual": 0.5849262,
+      "n": 999,
+      "mean": 0.544887,
+      "low": 0.5249076,
+      "high": 0.5652301,
+      "delta": 0.0400392,
+      "atLeast": 0
+    },
+    "equalArea": {
+      "actual": 0.5849262,
+      "n": 999,
+      "mean": 0.5924945,
+      "low": 0.5756467,
+      "high": 0.6086522,
+      "delta": -0.0075683,
+      "atLeast": 815
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1524577,
+      "low": 1.1064487,
+      "high": 1.1982938,
+      "delta": -0.1524577,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 1,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 20,
+    "step": 0.5,
+    "predictedKm2": 53707.5,
+    "coreFraction": 0.2719549,
+    "fixed": {
+      "actual": 0.5004143,
+      "n": 999,
+      "mean": 0.4656155,
+      "low": 0.4502738,
+      "high": 0.4799247,
+      "delta": 0.0347988,
+      "atLeast": 0
+    },
+    "equalArea": {
+      "actual": 0.5004143,
+      "n": 999,
+      "mean": 0.5061541,
+      "low": 0.4960474,
+      "high": 0.5145381,
+      "delta": -0.0057398,
+      "atLeast": 876
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1151095,
+      "low": 1.0764325,
+      "high": 1.151976,
+      "delta": -0.1151095,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 2,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 2.5,
+    "step": 0.5,
+    "predictedKm2": 1724.5,
+    "coreFraction": 0.4567119,
+    "fixed": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1,
+      "low": 1,
+      "high": 1,
+      "delta": 0,
+      "atLeast": 999
+    },
+    "equalArea": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1,
+      "low": 1,
+      "high": 1,
+      "delta": 0,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.2035094,
+      "low": 1.1364164,
+      "high": 1.2716729,
+      "delta": -0.2035094,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 2,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 5,
+    "step": 0.5,
+    "predictedKm2": 3962.5,
+    "coreFraction": 0.4567119,
+    "fixed": {
+      "actual": 0.9975394,
+      "n": 999,
+      "mean": 0.9989575,
+      "low": 0.9979066,
+      "high": 1,
+      "delta": -0.001418,
+      "atLeast": 999
+    },
+    "equalArea": {
+      "actual": 0.9975394,
+      "n": 999,
+      "mean": 0.9994642,
+      "low": 0.9986942,
+      "high": 1,
+      "delta": -0.0019248,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.2436001,
+      "low": 1.1625868,
+      "high": 1.3099685,
+      "delta": -0.2436001,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 2,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 10,
+    "step": 0.5,
+    "predictedKm2": 8287.25,
+    "coreFraction": 0.4567119,
+    "fixed": {
+      "actual": 0.9806027,
+      "n": 999,
+      "mean": 0.9871638,
+      "low": 0.9812884,
+      "high": 0.995826,
+      "delta": -0.0065611,
+      "atLeast": 996
+    },
+    "equalArea": {
+      "actual": 0.9806027,
+      "n": 999,
+      "mean": 0.9921935,
+      "low": 0.9854427,
+      "high": 0.9989067,
+      "delta": -0.0115908,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1017188,
+      "low": 1.0451899,
+      "high": 1.1472744,
+      "delta": -0.1017188,
+      "atLeast": 998
+    }
+  },
+  {
+    "site": 2,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 15,
+    "step": 0.5,
+    "predictedKm2": 11696,
+    "coreFraction": 0.4567119,
+    "fixed": {
+      "actual": 0.9412192,
+      "n": 999,
+      "mean": 0.9482519,
+      "low": 0.9360563,
+      "high": 0.9681163,
+      "delta": -0.0070326,
+      "atLeast": 741
+    },
+    "equalArea": {
+      "actual": 0.9412192,
+      "n": 999,
+      "mean": 0.9499945,
+      "low": 0.9342359,
+      "high": 0.9657591,
+      "delta": -0.0087753,
+      "atLeast": 869
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.0071184,
+      "low": 0.9597726,
+      "high": 1.0398641,
+      "delta": -0.0071184,
+      "atLeast": 629
+    }
+  },
+  {
+    "site": 2,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 20,
+    "step": 0.5,
+    "predictedKm2": 14216.25,
+    "coreFraction": 0.4567119,
+    "fixed": {
+      "actual": 0.8759342,
+      "n": 999,
+      "mean": 0.8867923,
+      "low": 0.8710815,
+      "high": 0.917601,
+      "delta": -0.0108581,
+      "atLeast": 810
+    },
+    "equalArea": {
+      "actual": 0.8759342,
+      "n": 999,
+      "mean": 0.8763506,
+      "low": 0.8556089,
+      "high": 0.8900979,
+      "delta": -0.0004164,
+      "atLeast": 578
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 0.9806845,
+      "low": 0.9356019,
+      "high": 1.0102524,
+      "delta": 0.0193155,
+      "atLeast": 217
+    }
+  },
+  {
+    "site": 3,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 2.5,
+    "step": 0.5,
+    "predictedKm2": 3118.25,
+    "coreFraction": 0.4750328,
+    "fixed": {
+      "actual": 0.999519,
+      "n": 999,
+      "mean": 0.9850646,
+      "low": 0.9763106,
+      "high": 0.9995616,
+      "delta": 0.0144543,
+      "atLeast": 29
+    },
+    "equalArea": {
+      "actual": 0.999519,
+      "n": 999,
+      "mean": 0.986188,
+      "low": 0.9777288,
+      "high": 0.9996944,
+      "delta": 0.0133309,
+      "atLeast": 31
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1234956,
+      "low": 1.0743205,
+      "high": 1.1714102,
+      "delta": -0.1234956,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 3,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 5,
+    "step": 0.5,
+    "predictedKm2": 6699.75,
+    "coreFraction": 0.4750328,
+    "fixed": {
+      "actual": 0.9834695,
+      "n": 999,
+      "mean": 0.9618866,
+      "low": 0.9472076,
+      "high": 0.985809,
+      "delta": 0.021583,
+      "atLeast": 34
+    },
+    "equalArea": {
+      "actual": 0.9834695,
+      "n": 999,
+      "mean": 0.9680231,
+      "low": 0.9541053,
+      "high": 0.9890683,
+      "delta": 0.0154464,
+      "atLeast": 41
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1580181,
+      "low": 1.0952647,
+      "high": 1.2178813,
+      "delta": -0.1580181,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 3,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 10,
+    "step": 0.5,
+    "predictedKm2": 13736.75,
+    "coreFraction": 0.4750328,
+    "fixed": {
+      "actual": 0.9523359,
+      "n": 999,
+      "mean": 0.9181573,
+      "low": 0.9021628,
+      "high": 0.954506,
+      "delta": 0.0341786,
+      "atLeast": 29
+    },
+    "equalArea": {
+      "actual": 0.9523359,
+      "n": 999,
+      "mean": 0.926362,
+      "low": 0.9093017,
+      "high": 0.9582671,
+      "delta": 0.0259739,
+      "atLeast": 36
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.109896,
+      "low": 1.0616776,
+      "high": 1.1500537,
+      "delta": -0.109896,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 3,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 15,
+    "step": 0.5,
+    "predictedKm2": 20021.5,
+    "coreFraction": 0.4750328,
+    "fixed": {
+      "actual": 0.9252678,
+      "n": 999,
+      "mean": 0.8864144,
+      "low": 0.8743803,
+      "high": 0.9248654,
+      "delta": 0.0388534,
+      "atLeast": 22
+    },
+    "equalArea": {
+      "actual": 0.9252678,
+      "n": 999,
+      "mean": 0.8928904,
+      "low": 0.880334,
+      "high": 0.9268291,
+      "delta": 0.0323775,
+      "atLeast": 27
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.0624395,
+      "low": 1.0186674,
+      "high": 1.090665,
+      "delta": -0.0624395,
+      "atLeast": 996
+    }
+  },
+  {
+    "site": 3,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 20,
+    "step": 0.5,
+    "predictedKm2": 25279,
+    "coreFraction": 0.4750328,
+    "fixed": {
+      "actual": 0.8979192,
+      "n": 999,
+      "mean": 0.8579167,
+      "low": 0.8469624,
+      "high": 0.8938375,
+      "delta": 0.0400025,
+      "atLeast": 15
+    },
+    "equalArea": {
+      "actual": 0.8979192,
+      "n": 999,
+      "mean": 0.8652222,
+      "low": 0.8553889,
+      "high": 0.8951062,
+      "delta": 0.0326971,
+      "atLeast": 18
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.0543813,
+      "low": 1.0123917,
+      "high": 1.0748546,
+      "delta": -0.0543813,
+      "atLeast": 992
+    }
+  },
+  {
+    "site": 4,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 2.5,
+    "step": 0.5,
+    "predictedKm2": 1059.75,
+    "coreFraction": 0.4375883,
+    "fixed": {
+      "actual": 0.7600849,
+      "n": 999,
+      "mean": 0.8220282,
+      "low": 0.7887828,
+      "high": 0.8574194,
+      "delta": -0.0619433,
+      "atLeast": 999
+    },
+    "equalArea": {
+      "actual": 0.7600849,
+      "n": 999,
+      "mean": 0.8247271,
+      "low": 0.7904804,
+      "high": 0.8612646,
+      "delta": -0.0646422,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.3945375,
+      "low": 1.2727058,
+      "high": 1.5029488,
+      "delta": -0.3945375,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 4,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 5,
+    "step": 0.5,
+    "predictedKm2": 3307,
+    "coreFraction": 0.4375883,
+    "fixed": {
+      "actual": 0.7144693,
+      "n": 999,
+      "mean": 0.7990567,
+      "low": 0.7722806,
+      "high": 0.8255547,
+      "delta": -0.0845874,
+      "atLeast": 999
+    },
+    "equalArea": {
+      "actual": 0.7144693,
+      "n": 999,
+      "mean": 0.8068953,
+      "low": 0.7768969,
+      "high": 0.8377432,
+      "delta": -0.0924259,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.4380737,
+      "low": 1.3113849,
+      "high": 1.5532204,
+      "delta": -0.4380737,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 4,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 10,
+    "step": 0.5,
+    "predictedKm2": 8626.5,
+    "coreFraction": 0.4375883,
+    "fixed": {
+      "actual": 0.6978207,
+      "n": 999,
+      "mean": 0.7759623,
+      "low": 0.7511537,
+      "high": 0.7957108,
+      "delta": -0.0781416,
+      "atLeast": 999
+    },
+    "equalArea": {
+      "actual": 0.6978207,
+      "n": 999,
+      "mean": 0.7870978,
+      "low": 0.7595354,
+      "high": 0.8091663,
+      "delta": -0.0892771,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.349228,
+      "low": 1.2270909,
+      "high": 1.4513418,
+      "delta": -0.349228,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 4,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 15,
+    "step": 0.5,
+    "predictedKm2": 14257.25,
+    "coreFraction": 0.4375883,
+    "fixed": {
+      "actual": 0.6869663,
+      "n": 999,
+      "mean": 0.7373185,
+      "low": 0.7165403,
+      "high": 0.7549483,
+      "delta": -0.0503523,
+      "atLeast": 999
+    },
+    "equalArea": {
+      "actual": 0.6869663,
+      "n": 999,
+      "mean": 0.7623628,
+      "low": 0.7319678,
+      "high": 0.7871756,
+      "delta": -0.0753965,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1963623,
+      "low": 1.1094706,
+      "high": 1.2570797,
+      "delta": -0.1963623,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 4,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 20,
+    "step": 0.5,
+    "predictedKm2": 19483.5,
+    "coreFraction": 0.4375883,
+    "fixed": {
+      "actual": 0.6591603,
+      "n": 999,
+      "mean": 0.6835268,
+      "low": 0.6668795,
+      "high": 0.6971596,
+      "delta": -0.0243665,
+      "atLeast": 991
+    },
+    "equalArea": {
+      "actual": 0.6591603,
+      "n": 999,
+      "mean": 0.7080101,
+      "low": 0.6784321,
+      "high": 0.7304417,
+      "delta": -0.0488497,
+      "atLeast": 996
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.0935651,
+      "low": 1.0416891,
+      "high": 1.130957,
+      "delta": -0.0935651,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 0,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 2.5,
+    "step": 0.5,
+    "fixed": {
+      "actual": 0.9003205,
+      "n": 999,
+      "mean": 0.9082614,
+      "low": 0.8959977,
+      "high": 0.918972,
+      "delta": -0.0079408,
+      "atLeast": 913
+    },
+    "equalArea": {
+      "actual": 0.9003205,
+      "n": 999,
+      "mean": 0.9105298,
+      "low": 0.8983447,
+      "high": 0.9213292,
+      "delta": -0.0102092,
+      "atLeast": 949
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.2504792,
+      "low": 1.2084157,
+      "high": 1.2910694,
+      "delta": -0.2504792,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 0,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 5,
+    "step": 0.5,
+    "fixed": {
+      "actual": 0.8690167,
+      "n": 999,
+      "mean": 0.8835004,
+      "low": 0.8711861,
+      "high": 0.894131,
+      "delta": -0.0144838,
+      "atLeast": 989
+    },
+    "equalArea": {
+      "actual": 0.8690167,
+      "n": 999,
+      "mean": 0.8916944,
+      "low": 0.879156,
+      "high": 0.9027122,
+      "delta": -0.0226778,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.296029,
+      "low": 1.2513959,
+      "high": 1.3368921,
+      "delta": -0.296029,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 0,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 10,
+    "step": 0.5,
+    "fixed": {
+      "actual": 0.8278329,
+      "n": 999,
+      "mean": 0.8341244,
+      "low": 0.8226796,
+      "high": 0.8453667,
+      "delta": -0.0062914,
+      "atLeast": 874
+    },
+    "equalArea": {
+      "actual": 0.8278329,
+      "n": 999,
+      "mean": 0.8520196,
+      "low": 0.8406404,
+      "high": 0.8630802,
+      "delta": -0.0241866,
+      "atLeast": 999
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1998093,
+      "low": 1.1593317,
+      "high": 1.2358019,
+      "delta": -0.1998093,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 0,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 15,
+    "step": 0.5,
+    "fixed": {
+      "actual": 0.7845949,
+      "n": 999,
+      "mean": 0.779218,
+      "low": 0.7693367,
+      "high": 0.7899842,
+      "delta": 0.0053769,
+      "atLeast": 139
+    },
+    "equalArea": {
+      "actual": 0.7845949,
+      "n": 999,
+      "mean": 0.7994355,
+      "low": 0.7884706,
+      "high": 0.8092037,
+      "delta": -0.0148407,
+      "atLeast": 995
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.1045945,
+      "low": 1.0743292,
+      "high": 1.1298444,
+      "delta": -0.1045945,
+      "atLeast": 999
+    }
+  },
+  {
+    "site": 0,
+    "h": 0.5,
+    "guard": 3,
+    "outer": 40,
+    "cut": 5,
+    "frac": 0.5,
+    "r": 20,
+    "step": 0.5,
+    "fixed": {
+      "actual": 0.733357,
+      "n": 999,
+      "mean": 0.7234628,
+      "low": 0.7145553,
+      "high": 0.7341686,
+      "delta": 0.0098942,
+      "atLeast": 32
+    },
+    "equalArea": {
+      "actual": 0.733357,
+      "n": 999,
+      "mean": 0.7389342,
+      "low": 0.7285968,
+      "high": 0.7482531,
+      "delta": -0.0055772,
+      "atLeast": 873
+    },
+    "areaRatio": {
+      "actual": 1,
+      "n": 999,
+      "mean": 1.0609351,
+      "low": 1.0373353,
+      "high": 1.079001,
+      "delta": -0.0609351,
+      "atLeast": 999
+    }
+  }
+]

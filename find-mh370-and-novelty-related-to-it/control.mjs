@@ -30,7 +30,7 @@ function boundary(polys){
 }
 const origins=[[93.7,-34.3],[96.4,-32],[98.1,-30],[100,-27.6]]
 const radii=[.5,1,1.5,2,2.5,3,4,4.807425,5,6,7,8,9,10,12,15,17,20,25,30,40,45]
-function experiment(site,h=.1,guard=3,outer=20){
+function experiment(site,h=.1,guard=3,outer=20,raw=false){
   const proj=projection(...origins[site-1])
   const all=polygons(data.shade,proj)
   const local=[all[site-1]]
@@ -46,6 +46,7 @@ function experiment(site,h=.1,guard=3,outer=20){
   const ring=difference(buffer(edges,outer,h),shade,unc,fill(other,h),buffer(boundary(other),guard,h))
   const base=sections(data.tracks,100,0,[85,106,-40,-23],2.5,proj)
     .filter(s=>s.group==='2018'&&s.day>='2018-01-22'&&s.day<='2018-05-27')
+  if(raw)return {core,ring,base}
   const centre=[0,0],reach=Math.max(...local[0][0].map(p=>dist(p,centre,centre)))+outer
   const a=area(h,shade),c=area(h,core),n=area(h,ring)
   function test(cut=5,rads=radii,mode='slow'){
@@ -77,5 +78,5 @@ function run(){
   if(!origins[site-1]||!h||!guard||outer<=guard)throw Error('site h guard outer full')
   save('site-'+[site,h,guard,outer,full].join('-'),panel(site,h,guard,outer,!!full))
 }
-export {difference,boundary}
+export {difference,boundary,experiment}
 if(import.meta.url===new URL('file:'+process.argv[1]).href)run()
