@@ -6,6 +6,28 @@
 
 From this directory run `python3 audit.py` with stock Python 3.10+ and internet on first use. Allow a few minutes and approximately 1 GB of free RAM. Files are downloaded at fixed revisions and checked against SHA256SUMS. CAPTION wrappers are read as JSON data only. The script writes CSV tables in results/. Distances are kilometres and areas are square kilometres. 
 
+## Where the calendar changes the interpretation
+
+Only two gap shapes intersect the published 2025–26 proxy. The table gives their bounding boxes, not search targets. The last column measures the nearest slow line during official dates. These shapes include open bays.
+
+| ID | Longitude E | Latitude S | Proxy intersection km² | Of which outside 2018 shading km² | Official-window distance km |
+|---|---|---|---:|---:|---:|
+| 1 | 92.630–93.310 | 34.3425–34.8575 | 47.97 | 15.95 | 80.03 |
+| 3 | 93.2075–93.380 | 34.425–34.545 | 13.48 | 8.64 | 69.90 |
+
+**Look up February 2025 mission records for these shapes.** Slow lines crossed gap 1 on 26 February and gap 3 on 24 February, among other possible dates. The 7,571 km² announcement cannot substantiate coverage here. Early work was real and may have covered either area. Neither these 24.59 km² nor the full 61.45 km² can be added to an unsearched-area total.
+
+### Track reconstruction
+
+After `python3 survey.py`, use Node.js 20+ with no packages. Run `node test.mjs && node segments.mjs && node bounds.mjs`. The segment sweep takes several minutes. I used an independent JS implementation of the [published speed rule](https://github.com/lilani-dk/mh370-open-search-map/blob/21332fff9d489c4958d5f2eee396028cc135aa17/src/ship-footprint.js). Great-circle displacement divided by elapsed time, below 5 knots, both ends inside the box, maximum separation 2.5 h. Assign each segment by midpoint UTC. Intersect exact horizontal spans through round-ended straight segments in the local equal-area plane. This avoids the original half-kilometre distance grid. Compare at 100, 40 and 10 m strip height. Unit tests include analytic capsule areas, reversed duplicates, holes, tangency and source counts.
+
+- All dates give 876 segments and 7,759.56 km² at 2.5 km radius. Intersection over union with the published proxy is 0.910. The 354 early segments alone reconstruct 60.11 of the published 61.45 km² within the gaps. The full reconstructed 64.47 km² intersection occurs entirely before signing.
+- The 518 official-window segments give 4,270.34 km² at that radius. Fitting the area requires 4.807 km, giving only 0.386 intersection over union with the published proxy. Both have zero gap overlap. Four more segments fall outside both the early and official groups.
+- All 60 combinations of speed threshold (3, 4, 5, 6, 8 knots), time offset (−12, −6, 0, +6, +8, +12 h) and maximum gap (1, 2.5 h) give zero overlap at both fixed and fitted radii (3.65–6.26 km fitted). These are deterministic perturbations, not independent trials.
+- Independent vector distance check in an expanded box (80–110°E, 22–43°S) gives a minimum over all 40 of 24.52 km at gap 31 on 6 January 2026. Even admitting fast transits up to 100 knots and shifting dates ±12 h, minimum separation stays above 19 km. See bounds.json for speed and time combinations, including each polygon's nearest day. Distances are projected and rounded. They constrain this model only. The nearest ship can be far from a working AUV.
+
+The raw traces have no swath widths, AUV locations or imagery quality. The official area applies within a defined search area with unpublished boundaries, so even a calendar-aligned fit is an intentionally artificial comparison.
+
 ## Independent map check
 
 I integrated horizontal polygon spans in an ellipsoidal WGS84 Lambert azimuthal equal-area projection centred at 93°E, 35°S. The 40 gap shapes sum to 822.35947 km² by shoelace and 822.35933 by 2 m strip integration. The overlap with shaded 2018 areas is **471.86533 km²**, reproducing the overlap part of Wonder R1 by Cobalt. I excluded the unshaded northern extension. The planned site boxes give 460.51396 instead. See convergence.csv and gaps.csv. The numerical precision tests the implementation only. Source map edges are uncertain by kilometres.
