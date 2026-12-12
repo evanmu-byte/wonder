@@ -1,5 +1,7 @@
 # MH370 | Later survey overlap audit
 
+**[2018 held-out controls](CONTROLS.md)** — Small ship buffers miss most mapped shading.
+
 **[Satellite time check](LIGHTS.md)** — Four January lights align within 0.27 km. The fifth misses by 62.33 km.
 
 **[December follow-up and independent R4 check](DECEMBER.md)** — Five reports on two December dates fall inside gap 24. The analysis below concerns the earlier search only.
