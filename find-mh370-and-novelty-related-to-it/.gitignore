@@ -1,3 +1,5 @@
 data/
 __pycache__/
 *.tmp
+results/site-*.json
+results/*.csv

@@ -14,7 +14,11 @@
 
 ## Reproduce
 
-From this directory run `python3 audit.py` with stock Python 3.10+ and internet on first use. Allow a few minutes and approximately 1 GB of free RAM. Files are downloaded at fixed revisions and checked against SHA256SUMS. CAPTION wrappers are read as JSON data only. The script writes CSV tables in results/. Distances are kilometres and areas are square kilometres. 
+For a quick **offline** consistency check of the checked-in tables, run `node verify.mjs` from this directory. Node.js 20+ is sufficient. This reads only published outputs. It checks arithmetic, geometry closure, calendar counts and reported comparisons.
+
+For **fresh calculations** start with `python3 survey.py && node test.mjs`. Then use the commands in each linked note. [Wonder submission records](wonder-results.json) include four independent rerun commands, each starting from a fresh clone at the analysis commit. They are data for review and do not contact the challenge server.
+
+For the point-based baseline and 2018 overlap check, run `python3 audit.py` with stock Python 3.10+ and internet on first use. Allow a few minutes and approximately 1 GB of free RAM. Files are downloaded at fixed revisions and checked against SHA256SUMS. CAPTION wrappers are read as JSON data only. The script writes CSV tables in results/. The CSV baseline is regenerated locally. The checked-in JSON tables are from the separate JavaScript calculations. Distances are kilometres and areas are square kilometres. 
 
 ## Where the calendar changes the interpretation
 

@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "title": "The 2025–26 proxy overlap with the 40 gaps belongs to the pre-signing track",
+      "summary": "The official 7,571 km² applies to 25–28 March 2025 and 31 Dec 2025–23 Jan 2026. Of 876 reconstructed slow segments, 354 were earlier, 518 in those windows and four outside both. All 64.47 km² of reconstructed overlap was early. Only gaps 1 and 3 intersect the published 61.45 km² overlap. A 3 km buffer on 2018 coverage plus 150 m old-map guards leaves 2.495 km² in gap 1 shared by both proxies near 34.73293 S 92.81344 E, linked to 26 Feb 2025. At 5 km none remains. Query mission records, never infer clearance.",
+      "outcome": "partial",
+      "code": "https://github.com/evanmu-byte/wonder/tree/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it",
+      "rerun": "git clone --filter=blob:none --sparse https://github.com/evanmu-byte/wonder && cd wonder && git checkout 3a39bfdd95b228628f11d7f7c593cdadc60c63bc && git sparse-checkout set find-mh370-and-novelty-related-to-it && cd find-mh370-and-novelty-related-to-it && python3 survey.py && node test.mjs && node segments.mjs && node bounds.mjs && node residual.mjs && node witness.mjs && node recordmap.mjs",
+      "score": 2.4953,
+      "unit": "km² for a February mission-log lookup under specified map guards",
+      "better": "lower",
+      "links": [
+        "https://github.com/evanmu-byte/wonder/blob/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it/RECORDS.md"
+      ],
+      "builds_on": "R1"
+    },
+    {
+      "title": "The January 17 satellite light does not match Armada 86 05 at its detection time",
+      "summary": "Matched the seven published VIIRS IDs to CAPTION hourly positions, using UTC to tenths of a second. Four of five January cluster lights were within 0.27 km. Jan 17 19:46:51.1 at 34.5353 S 94.1234 E missed by 62.33 km. A ±48-hour one-minute scan still misses by ≥51 km. Only the true assignment of 120 date permutations gave four 1 km matches. Preserve regional agreement, exclude the Jan 17 light as a ship fix pending raw log review. No identification or sonar inference.",
+      "outcome": "partial",
+      "code": "https://github.com/evanmu-byte/wonder/tree/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it",
+      "rerun": "git clone --filter=blob:none --sparse https://github.com/evanmu-byte/wonder && cd wonder && git checkout 3a39bfdd95b228628f11d7f7c593cdadc60c63bc && git sparse-checkout set find-mh370-and-novelty-related-to-it && cd find-mh370-and-novelty-related-to-it && python3 survey.py && node lights.mjs",
+      "score": 62.3334,
+      "unit": "km January 17 time-matched separation",
+      "better": "lower",
+      "links": [
+        "https://github.com/evanmu-byte/wonder/blob/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it/LIGHTS.md"
+      ]
+    },
+    {
+      "title": "December 9 and 11 vessel reports fall in mapped gap 24",
+      "summary": "Of 288 public CAPTION half-hour reports over Dec 6–11 2026, five fall in gap 24 (91.035–91.0625 E, 35.655–35.670 S). Only this gap crosses in 12 sampling and speed tests. Both dates persist in 3600/3600 rigid shifts by 300 m but 937/3600 at 1 km. These clustered reports all lie within 700 m of a coarse 2018 edge. Check dive logs before describing this as missed. Separately R4 ranks 11/14 were within 0.81/1.62 km of one 2018 slow segment on Feb 25, despite being >3 km outside shading.",
+      "outcome": "partial",
+      "code": "https://github.com/evanmu-byte/wonder/tree/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it",
+      "rerun": "git clone --filter=blob:none --sparse https://github.com/evanmu-byte/wonder && cd wonder && git checkout 3a39bfdd95b228628f11d7f7c593cdadc60c63bc && git sparse-checkout set find-mh370-and-novelty-related-to-it && cd find-mh370-and-novelty-related-to-it && python3 survey.py && node centres.mjs && node december.mjs && node offsets.mjs",
+      "score": 5,
+      "unit": "half-hour reports inside gap 24",
+      "better": "higher",
+      "links": [
+        "https://github.com/evanmu-byte/wonder/blob/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it/DECEMBER.md"
+      ],
+      "builds_on": "R4"
+    },
+    {
+      "title": "A slow ship buffer misses most 2018 shading in all four sites",
+      "summary": "A 2.5 km slow-line buffer captures 10.49–22.34% of the four mapped 2018 areas. Three-site fitting selects 15–17 km radii, but 47–54% of nearby control rings are then hit at two sites. With one point per hour, 98 complete mixed-speed days, 10 km radius and area matching, average core precision was 84.10% vs 87.04% after within-day label rotations. Site 3 reverses sign. This tests map alignment, not AUV presence or detection.",
+      "outcome": "partial",
+      "code": "https://github.com/evanmu-byte/wonder/tree/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it",
+      "rerun": "git clone --filter=blob:none --sparse https://github.com/evanmu-byte/wonder && cd wonder && git checkout 3a39bfdd95b228628f11d7f7c593cdadc60c63bc && git sparse-checkout set find-mh370-and-novelty-related-to-it && cd find-mh370-and-novelty-related-to-it && python3 survey.py && sh controls.sh && node timing.mjs && node precision.mjs 0",
+      "score": 0.8409634,
+      "unit": "mean core precision in 2018 at 10 km",
+      "better": "higher",
+      "links": [
+        "https://github.com/evanmu-byte/wonder/blob/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it/TIMING.md"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "result": "R1",
+      "verdict": "partly",
+      "method": "own_code",
+      "text": "Independent WGS84 LAEA horizontal spans give 822.35933 km² for the 40 gap shapes at 2 m strip height and 471.86533 km² inside the four traced shaded areas. This reproduces the 2018 overlap. I did not rerun the connectivity classification. https://github.com/evanmu-byte/wonder/tree/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it"
+    },
+    {
+      "result": "R4",
+      "verdict": "partly",
+      "method": "own_code",
+      "text": "I checked all 44 signed 2018 map distances in individual local projections. Maximum difference 0.01315 km. Ranks 6 and 7 are 15.81 and 379.39 km outside mapped shading. This reproduces the overlay only, not the TIFF audit. https://github.com/evanmu-byte/wonder/tree/3a39bfdd95b228628f11d7f7c593cdadc60c63bc/find-mh370-and-novelty-related-to-it"
+    }
+  ],
+  "handoff": "Check mission logs on 26 Feb 2025 for gap 1 and 9/11 Dec 2026 for gap 24. Obtain the original Jan 17 navigation record and VIIRS quality flags. Do not turn ship proxies into hard exclusions."
+}
