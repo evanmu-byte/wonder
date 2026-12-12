@@ -1,5 +1,7 @@
 # MH370 | Later survey overlap audit
 
+**[Satellite time check](LIGHTS.md)** — Four January lights align within 0.27 km. The fifth misses by 62.33 km.
+
 **[December follow-up and independent R4 check](DECEMBER.md)** — Five reports on two December dates fall inside gap 24. The analysis below concerns the earlier search only.
 
 **A ship track cannot establish which seabed was searched.** The [Malaysian AAIB update of 8 March 2026](https://www.mot.gov.my/en/Kenyataan%20Media/Year%202026/MH370%20Search%20Operation%202025-2026%20-%20Update%20to%20Families.pdf) assigns about 7,571 km² to 25–28 March 2025 and 31 December 2025–23 January 2026. It explicitly treats earlier work separately. A public [ship footprint](https://github.com/lilani-dk/mh370-open-search-map/blob/21332fff9d489c4958d5f2eee396028cc135aa17/layers/oi-2025-ship.geojson) matches approximately that area using dates going back to February 2025. Check the dates before using that footprint as an exclusion.
